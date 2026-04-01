@@ -1,0 +1,4 @@
+# Crosslink trusted signers
+# Format: <principal> <key-type> <base64-key> [comment]
+# approved by doll at 2026-04-01 19:46:40 UTC
+test-agent@crosslink ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJgZMQawyoFkbMdouOGOglzNFajkcfPv0sp1caoAEoGy crosslink-agent:test-agent@dollspace
